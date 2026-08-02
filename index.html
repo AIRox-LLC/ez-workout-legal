@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EZ Workout — Privacy Policy</title>
+<style>
+  :root { color-scheme: light dark; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+    max-width: 780px;
+    margin: 0 auto;
+    padding: 2.5rem 1.25rem 5rem;
+    line-height: 1.6;
+    color: #1a1a1a;
+    background: #fff;
+  }
+  @media (prefers-color-scheme: dark) {
+    body { color: #e5e5e5; background: #121212; }
+    a { color: #7db8ff; }
+    table { border-color: #333 !important; }
+    th, td { border-color: #333 !important; }
+    hr { border-color: #333; }
+  }
+  h1 { font-size: 1.75rem; margin-bottom: 0.25rem; }
+  h2 { font-size: 1.25rem; margin-top: 2.5rem; border-bottom: 1px solid #ddd; padding-bottom: 0.4rem; }
+  table { width: 100%; border-collapse: collapse; margin: 1rem 0; font-size: 0.95rem; }
+  th, td { border: 1px solid #ddd; padding: 0.5rem 0.7rem; text-align: left; vertical-align: top; }
+  th { background: rgba(127,127,127,0.08); }
+  code { background: rgba(127,127,127,0.15); padding: 0.1rem 0.35rem; border-radius: 4px; font-size: 0.9em; }
+  .meta { color: #666; font-size: 0.95rem; }
+  .meta strong { color: inherit; }
+  footer { margin-top: 3rem; padding-top: 1rem; border-top: 1px solid #ddd; font-size: 0.85rem; color: #777; }
+  a { color: #2563eb; }
+</style>
+</head>
+<body>
+
+<h1>Privacy Policy — EZ Workout</h1>
+<p class="meta">
+  <strong>Effective date:</strong> May 25, 2026<br>
+  <strong>Last updated:</strong> July 26, 2026<br>
+  <strong>App name:</strong> EZ Workout<br>
+  <strong>Package / bundle ID:</strong> <code>com.ezworkoutapp</code><br>
+  <strong>Developer:</strong> Airox<br>
+  <strong>Contact:</strong> <a href="mailto:llcairox@gmail.com">llcairox@gmail.com</a>
+</p>
+
+<hr>
+
+<h2>1. Introduction</h2>
+<p>This Privacy Policy describes how <strong>EZ Workout</strong> ("the App", "we", "us") handles information when you use our mobile fitness application on Android and iOS.</p>
+<p>EZ Workout is a <strong>workout tracking app</strong> that helps you create routines, log training sessions, view progress, and adjust preferences (language, units, theme, rest timer).</p>
+<p>We designed the App to be <strong>offline-first</strong>: your workout data is stored <strong>on your device</strong>. We <strong>do not operate user accounts</strong>, <strong>do not run advertising</strong>, and <strong>do not integrate third-party analytics or crash reporting SDKs</strong> in the application code.</p>
+
+<h2>2. Summary (plain language)</h2>
+<table>
+<tr><th>Topic</th><th>What EZ Workout does today</th></tr>
+<tr><td>Account / login</td><td><strong>Not offered</strong> — no email, password, or social sign-in</td></tr>
+<tr><td>Workout data</td><td>Stored <strong>locally</strong> on your device (SQLite + local storage)</td></tr>
+<tr><td>Cloud sync</td><td><strong>Not implemented</strong> — we do not receive your workout data on our servers</td></tr>
+<tr><td>Analytics / ads</td><td><strong>Not implemented</strong> in the App</td></tr>
+<tr><td>Crash reporting</td><td><strong>Not implemented</strong> (no Sentry, Firebase Crashlytics, etc.)</td></tr>
+<tr><td>Notifications</td><td><strong>Local only</strong> — a rest-timer reminder scheduled on your device. No push service, no server involved.</td></tr>
+<tr><td>Sharing</td><td><strong>Only when you choose</strong> — via the system share sheet or by copying a routine to the clipboard for import</td></tr>
+<tr><td>Children</td><td>App is not directed at children under 13; we do not knowingly collect children's data</td></tr>
+</table>
+
+<h2>3. Information the App processes</h2>
+<h3>3.1 Data you provide (stored on device)</h3>
+<p>When you use EZ Workout, the App stores the following <strong>on your device only</strong>:</p>
+<ul>
+  <li><strong>Workout routines:</strong> names, exercise selections, target reps, weights, set counts, timestamps (created/updated).</li>
+  <li><strong>Workout history:</strong> completed sessions, exercises performed, reps completed, weights (kg internally), session duration, routine names, timestamps.</li>
+  <li><strong>Preferences:</strong> weight unit (kg/lbs), rest timer duration and on/off, rest-end notification on/off, dark/light theme, language (English, Spanish, Portuguese).</li>
+  <li><strong>Technical identifiers:</strong> randomly generated IDs (UUIDs) for routines, sessions, and sets — used locally to link records, <strong>not</strong> used to identify you across apps or websites.</li>
+</ul>
+<p>This information is <strong>fitness and wellness related</strong> (workout logs). It is <strong>not</strong> medical advice and the App is <strong>not</strong> a regulated medical device.</p>
+
+<h3>3.2 Data inferred from your device (stored on device)</h3>
+<ul>
+  <li><strong>Device language:</strong> On first launch, the App may read your device language (via <code>expo-localization</code>) to suggest a default UI language. You can change language anytime in Preferences. This value is stored locally with your other settings.</li>
+</ul>
+
+<h3>3.3 Data we do <strong>not</strong> collect</h3>
+<p>Based on the current App version, we <strong>do not</strong> collect or store on our servers:</p>
+<ul>
+  <li>Name, email address, phone number, or postal address</li>
+  <li>Payment or billing information (the App has no in-app purchases in code)</li>
+  <li>Precise geolocation or GPS</li>
+  <li>Photos, camera, microphone, or contacts</li>
+  <li>Health platform data (Apple Health, Google Health Connect) — <strong>no integration present</strong></li>
+  <li>Advertising identifiers</li>
+  <li>Browsing history outside the App</li>
+</ul>
+
+<h2>4. How we use information</h2>
+<p>All processing happens <strong>on your device</strong> to provide App functionality:</p>
+<ul>
+  <li>Display and edit your routines and training plans</li>
+  <li>Record and show workout history, volume, streaks, and progress charts</li>
+  <li>Apply your preferences (units, language, theme, rest timer, notifications)</li>
+  <li>Generate share text when <strong>you</strong> tap Share, and import a routine when <strong>you</strong> choose to paste/open one (see Section 5)</li>
+  <li>Schedule a local, on-device notification when you enable the rest-timer reminder</li>
+</ul>
+<p>We <strong>do not</strong> use your workout data for advertising, profiling, or sale to data brokers.</p>
+
+<h2>5. Sharing and disclosure</h2>
+<h3>5.1 We do not sell your data</h3>
+<p>We do not sell, rent, or trade your personal information.</p>
+
+<h3>5.2 User-initiated sharing</h3>
+<p>If you use <strong>Share routine</strong>, the App opens your device's <strong>system share dialog</strong>. You choose the app or recipient (e.g. messaging, email). The shared message may include:</p>
+<ul>
+  <li>Routine name</li>
+  <li>Number of exercises</li>
+  <li>A deep link (<code>ezworkout://…</code>) and the Google Play listing URL</li>
+</ul>
+<p><strong>We do not control</strong> what third-party apps do with content you share. Sharing is <strong>optional</strong> and <strong>initiated by you</strong>.</p>
+
+<h3>5.3 Importing a shared routine</h3>
+<p>The App supports importing a routine that someone shared with you, either by tapping a <code>ezworkout://</code> deep link (where supported by the sending app) or by using the in-app <strong>"Import routine"</strong> action, which reads a routine payload from your clipboard after you copy a shared message. Import always shows you a preview (routine name, number of exercises) that you must confirm before anything is saved. <strong>No routine data is sent to our servers</strong> as part of sharing or importing — the payload travels only through the message you shared and your device's clipboard.</p>
+
+<h3>5.4 Service providers (infrastructure, not runtime tracking)</h3>
+<ul>
+  <li><strong>Expo / EAS (build):</strong> Source code is uploaded to Expo Application Services <strong>when the developer builds the app</strong> — this is a <strong>development and distribution</strong> process, not collection of end-user workout data at runtime.</li>
+  <li><strong>Google Play / Apple App Store:</strong> If you download the App from a store, that store's privacy policy applies to the download transaction and store account.</li>
+</ul>
+<p>The App's production code <strong>does not</strong> call developer-operated APIs to upload workouts, analytics, or crash reports.</p>
+
+<h2>6. Storage, retention, and security</h2>
+<h3>6.1 Local storage</h3>
+<ul>
+  <li><strong>SQLite</strong> (<code>expo-sqlite</code>): workout sessions and sets</li>
+  <li><strong>AsyncStorage:</strong> routines JSON and settings object (<code>@settings</code>, <code>ez_workout_routines</code>)</li>
+</ul>
+<p>Data remains on your device until you delete it or uninstall the App.</p>
+
+<h3>6.2 Retention</h3>
+<p>There is no automatic cloud backup of your workouts by us. Retention is controlled by you:</p>
+<ul>
+  <li><strong>Uninstall</strong> the App → OS typically removes app data</li>
+  <li><strong>Clear app storage</strong> (Android) / <strong>Delete app</strong> (iOS) → removes local data</li>
+  <li>Preferences include a <strong>Reset Preferences</strong> option (with confirmation) for app settings; workout data is removed via uninstall or clearing app storage</li>
+</ul>
+
+<h3>6.3 Security</h3>
+<ul>
+  <li>Workout data is <strong>not transmitted</strong> to our servers in the current version, so there is <strong>no transmission to encrypt</strong> in that respect.</li>
+  <li>Android release configuration sets <code>usesCleartextTraffic: false</code> (no insecure HTTP for app traffic).</li>
+  <li><code>allowBackup</code> is disabled in the Android configuration.</li>
+</ul>
+
+<h2>7. Offline-first behavior</h2>
+<p>EZ Workout is intended to work <strong>without an internet connection</strong> for core features (routines, training, history, progress, preferences).</p>
+<p>The Android manifest includes the <code>INTERNET</code> permission (common in React Native / Expo builds) and a notifications permission (Android 13+) used only to schedule your local rest-timer reminder. <strong>The App's application code does not perform routine network requests</strong> to sync workouts or track users.</p>
+
+<h2>8. Analytics, crash reporting, and authentication</h2>
+<table>
+<tr><th>Capability</th><th>Status in current App</th></tr>
+<tr><td>Firebase / Google Analytics</td><td><strong>Not integrated</strong></td></tr>
+<tr><td>Crashlytics / Sentry / Bugsnag</td><td><strong>Not integrated</strong></td></tr>
+<tr><td>Advertising SDKs</td><td><strong>Not integrated</strong></td></tr>
+<tr><td>Notifications</td><td><strong>Local only</strong> (on-device rest-timer reminder). No push notification service or server is involved.</td></tr>
+<tr><td>User accounts / authentication</td><td><strong>Not integrated</strong></td></tr>
+</table>
+
+<h2>9. Third-party libraries</h2>
+<p>The App uses open-source libraries (React Native, Expo modules, React Navigation, Redux, etc.) for UI, navigation, local database, localization, haptics, notifications, and charts. These libraries operate <strong>on device</strong> as part of the App binary and are not configured to send workout data to third-party analytics endpoints.</p>
+
+<h2>10. Your rights and choices</h2>
+<p>Depending on your region (e.g. GDPR, LGPD, CCPA), you may have rights regarding personal data. Because we <strong>do not receive</strong> your workout data on our servers:</p>
+<ul>
+  <li><strong>Access / portability:</strong> Export is limited to what you can copy via Share or device backup tools; there is no cloud export feature.</li>
+  <li><strong>Deletion:</strong> Uninstall the App or clear app data on your device.</li>
+  <li><strong>Correction:</strong> Edit routines and history inside the App.</li>
+  <li><strong>Objection / restriction:</strong> Not applicable to server processing because we do not process your data on servers.</li>
+</ul>
+<p>For privacy requests, contact us (Section 12).</p>
+
+<h2>11. Children's privacy</h2>
+<p>EZ Workout is not directed at children under 13 (or the minimum age in your jurisdiction). We do not knowingly collect personal information from children. If you believe a child has provided information through the App, contact us and we will assist with deletion on the device (we hold no server copy).</p>
+
+<h2>12. International users &amp; contact</h2>
+<p>The App is available internationally. Data stays on your device unless <strong>you</strong> share it through another app. If you are in the EU, UK, Brazil, or other regions with privacy laws, you may contact us for questions about this policy.</p>
+<p><strong>Contact:</strong> <a href="mailto:llcairox@gmail.com">llcairox@gmail.com</a></p>
+
+<h2>13. Changes to this policy</h2>
+<p>We may update this Privacy Policy when the App changes (e.g. cloud sync, accounts, analytics). We will update the "Last updated" date and, where required, notify you in the App or store listing. Continued use after changes constitutes acceptance of the updated policy.</p>
+
+<footer>
+  This document was prepared from a source-code audit of EZ Workout. It does not constitute legal advice.
+</footer>
+
+</body>
+</html>
